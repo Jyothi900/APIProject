@@ -1,0 +1,53 @@
+﻿# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider IDE
+.idea/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+
+# Generated files
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.bak
+*.tmp
+
+# Test results
+TestResult*/
+[TestResults]/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+out/
+dist/
+
+# Secrets
+appsettings.*.json
+!appsettings.json    
+
+# OS specific
+.DS_Store
+Thumbs.db
